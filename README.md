@@ -44,7 +44,7 @@ Personal financial management system built with `Spring Boot` and `React`
 
 ## License
 
-This project is licensed under the [`MIT` License](./LICENSE)
+Original project material is licensed under [MITNC-1.1 (MIT + No Capture)](./LICENSE); third-party materials retain their own terms.
 
 ## Technology Stack
 
