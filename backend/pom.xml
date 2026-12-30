@@ -17,8 +17,8 @@
     <url>https://github.com/CaesarLi-WantToBeAFreeMan/caesar-financial-tracker</url>
     <licenses>
         <license>
-            <name>MIT License</name>
-            <url>https://opensource.org/licenses/MIT</url>
+            <name>MIT + No Capture License (MITNC-1.1)</name>
+            <url>https://github.com/CaesarJamesLEE/caesar-financial-tracker/blob/production/LICENSE</url>
             <distribution>repo</distribution>
         </license>
     </licenses>
